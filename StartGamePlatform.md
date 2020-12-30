@@ -26,6 +26,11 @@
 בין האי ליבשה יש שלושה גשרים ושאר היבשה מורכבת מאיזור הררי, איזור עם בתים, ויער.
 השחקן יכול ללכת בעולם ימינה, ישר ושמאלה בתנועה עם המקלדת והעכבר ובלחיצה על הלחצן השמאלי בעכבר השחקן יכול לזרוק בלוני מים שמתפוצצים במגע עם רכיב התנגשות והשם של רכיב ההתנגשות מודפס.
 
+<img src="https://user-images.githubusercontent.com/57191216/103337436-0d0c9900-4a84-11eb-8bb0-46ed5234afae.jpeg" width="500" height="400">
+<img src="https://user-images.githubusercontent.com/57191216/103337437-0e3dc600-4a84-11eb-8a45-410695511c5c.jpeg" width="500" height="400">
+<img src="https://user-images.githubusercontent.com/57191216/103337439-0ed65c80-4a84-11eb-8747-ecc1be3c4cf2.jpeg" width="500" height="400">
+<img src="https://user-images.githubusercontent.com/57191216/103337442-0f6ef300-4a84-11eb-80ff-c998c5182df9.jpeg" width="500" height="400">
+
 
 
 
